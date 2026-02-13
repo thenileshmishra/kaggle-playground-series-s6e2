@@ -7,3 +7,6 @@ jupyterlab
 ipykernel
 mlflow
 dvc
+statsmodels
+xgboost
+lightgbm
